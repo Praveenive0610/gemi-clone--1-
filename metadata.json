@@ -1,0 +1,5 @@
+{
+  "name": "Sparks tech",
+  "description": "A clone of the Sparks tech chat application, providing a seamless and responsive conversational AI experience powered by the Gemini API.",
+  "requestFramePermissions": []
+}
